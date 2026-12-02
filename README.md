@@ -5,6 +5,12 @@
 檢修單板電腦時，不必再接螢幕、鍵盤、滑鼠去查 IP。
 只要筆電和板子在同一個區網，開啟 EdgeScout 按一下「開始掃描」，就能列出區網中所有的樹莓派與 Jetson，並附上 IP、主機名稱與 MAC。
 
+## ⬇️ 下載
+
+**[下載 EdgeScout.exe（最新版）](https://github.com/YisrealHung/EdgeScout/releases/latest/download/EdgeScout.exe)**
+
+單一執行檔，免安裝。歷次版本與更新說明請見 [Releases](https://github.com/YisrealHung/EdgeScout/releases)。
+
 ---
 
 ## 功能特色
@@ -69,7 +75,7 @@
 
 ## 快速開始
 
-1. 雙擊 `EdgeScout.exe`
+1. 從 [Releases](https://github.com/YisrealHung/EdgeScout/releases/latest) 下載 `EdgeScout.exe`，雙擊執行
 2. 確認「掃描網段」是板子所在的網段
 3. 按「開始掃描」
 4. 在結果中找到你的板子，雙擊複製 IP，即可 `ssh` 連線
