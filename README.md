@@ -6,9 +6,9 @@ Windows 上用來找區網內 Raspberry Pi 和 NVIDIA Jetson 的小工具。
 
 ## 下載
 
-[EdgeScout.exe（最新版）](https://github.com/YisrealHung/EdgeScout/releases/latest/download/EdgeScout.exe)
+[EdgeScout.exe](https://github.com/YisrealHung/EdgeScout/releases/latest/download/EdgeScout.exe)
 
-單一執行檔，不用安裝。舊版本在 [Releases](https://github.com/YisrealHung/EdgeScout/releases)。
+單一執行檔，不用安裝。
 
 ## 使用方式
 
